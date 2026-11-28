@@ -1,0 +1,126 @@
+{
+  "format": 1,
+  "records": [
+    {
+      "id": "r01",
+      "kind": "roster",
+      "namespace": "regions",
+      "received_order": 1,
+      "title": "合成片区名册",
+      "text": "架空编号甲场2号与乙场2号不同，东片与南片共享桥线额度50单位，两片各记占用但合计受限。",
+      "references": []
+    },
+    {
+      "id": "r02",
+      "kind": "handover",
+      "namespace": "site-a",
+      "received_order": 2,
+      "title": "甲场早班交班",
+      "text": "今晚有50单位余量，仅含桥线共享额度，保温自用已扣。可以留20给东片，须东片接班确认。23时后备用进入保温。",
+      "references": []
+    },
+    {
+      "id": "r03",
+      "kind": "handover",
+      "namespace": "site-b",
+      "received_order": 3,
+      "title": "乙场交班",
+      "text": "我场2号可临时接替给南片25单位。过桥的量需在共享额度内，对已给东的部分不能二次承诺。",
+      "references": [
+        "r01"
+      ]
+    },
+    {
+      "id": "r04",
+      "kind": "confirmation",
+      "namespace": "east",
+      "received_order": 4,
+      "title": "东片确认 E1",
+      "text": "确认从甲场等待到22时，22至23时支持20，已约定。",
+      "references": [
+        "r01",
+        "r02"
+      ]
+    },
+    {
+      "id": "r05",
+      "kind": "confirmation",
+      "namespace": "south",
+      "received_order": 5,
+      "title": "南片确认 S1",
+      "text": "22至22:30已接收10单位并对清。另一22:30至23:30有15等待确认。",
+      "references": [
+        "r01",
+        "r03"
+      ]
+    },
+    {
+      "id": "r06",
+      "kind": "request",
+      "namespace": "east",
+      "received_order": 6,
+      "title": "新增请求 E2",
+      "text": "重点保障追加请求25，最晚21:50确认，可分两时段。",
+      "references": []
+    },
+    {
+      "id": "r07",
+      "kind": "request",
+      "namespace": "south",
+      "received_order": 7,
+      "title": "新增请求 S2",
+      "text": "保温设施申请额外20，最晚22:15确认。",
+      "references": []
+    },
+    {
+      "id": "r08",
+      "kind": "correction",
+      "namespace": "site-a",
+      "received_order": 8,
+      "title": "到站补充",
+      "text": "早班的50仍是桥线额度。但甲场在22:20至22:50提交的余量只有15，非甲场的贡献按各自确认。",
+      "references": [
+        "r02",
+        "r04"
+      ]
+    },
+    {
+      "id": "r09",
+      "kind": "confirmation",
+      "namespace": "east",
+      "received_order": 9,
+      "title": "东片反馈",
+      "text": "原有20的承诺收到了更正，东片未同意将其中5重新分配，想先知道替代空档。",
+      "references": [
+        "r04",
+        "r08"
+      ]
+    },
+    {
+      "id": "r10",
+      "kind": "handover",
+      "namespace": "site-b",
+      "received_order": 10,
+      "title": "乙场复述",
+      "text": "据甲场早班称可余50。乙场本晚只确认 S1 中已交的10，其他仍是备选。",
+      "references": [
+        "r02",
+        "r03",
+        "r05",
+        "r08"
+      ]
+    },
+    {
+      "id": "r11",
+      "kind": "confirmation",
+      "namespace": "south",
+      "received_order": 11,
+      "title": "双方替代确认",
+      "text": "调度办与南片确认22:50至23:20可用乙场15，按桥线剩余用，不能用来确认东片需求。",
+      "references": [
+        "r03",
+        "r05"
+      ]
+    }
+  ]
+}
